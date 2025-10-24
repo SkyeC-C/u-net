@@ -1,0 +1,7 @@
+numpy
+h5py
+matplotlib
+scipy
+scikit-image
+echopy
+PyQt5
